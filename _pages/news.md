@@ -6,6 +6,10 @@ nav: true
 nav_order: 2
 ---
 
+## Upcoming
+
+- **January 2027** — Irish Postgraduate & Early Career Economists Conference, Limerick
+
 ## Presentations
 
 - **November 2026** — BeNA Labor and Education Economics Workshop, Berlin
